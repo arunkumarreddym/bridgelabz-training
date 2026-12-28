@@ -35,7 +35,8 @@ The same source files are available in the standard Maven layout under `src/main
 | Programming Elements | 28/28 | Passed | [Programming Elements](https://github.com/arunkumarreddym/bridgelabz-training/tree/feature/programming-element) |
 | Control Flow | 40/43 | Passed | [Control Flow](https://github.com/arunkumarreddym/bridgelabz-training/tree/feature/control-flow) |
 | Arrays | 16/20 | Passed | [Arrays](https://github.com/arunkumarreddym/bridgelabz-training/tree/feature/arrays) |
-| Total | 84/91 | 84 source files compiled on their respective branches | |
+| Methods | 36/37 | Pending | [Methods](https://github.com/arunkumarreddym/bridgelabz-training/tree/feature/methods) |
+| Total | 120/128 | 84 previously compiled; 36 pending | |
 
 ## Daily learning log
 
@@ -61,3 +62,9 @@ mvn clean compile
 
 ## Author
 Mandala Arun Kumar Reddy
+
+## Java Methods – 28 Dec 2026
+
+[Methods feature branch](https://github.com/arunkumarreddym/bridgelabz-training/tree/feature/methods): 36 of 37 programs prepared (Level 1: 12, Level 2: 11, Level 3: 13). Level 2 Q10 BMI classification omitted because its figure was unavailable. Compilation of this new work is pending. Combined repository now contains 120 distinct programs. Methods are also available under core-programming/04-Methods on the overview branch.
+
+Assumptions: repeated handshake question retained; corrected quadratic discriminant and square root; duck number uses conventional non-leading zero definition rather than the sheet's non-zero wording; second extrema are distinct; exactly five years of service receives 2%; recursive sum limited to 1000; full running laps rounded up. OTP example is practice only, not secure authentication.
